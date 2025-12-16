@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajat Kumar - DevOps Engineer | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Rajat Kumar, a DevOps Engineer specializing in CI/CD, Cloud Infrastructure, and Automation.">
+    <meta name="keywords"
+        content="DevOps, AWS, Kubernetes, Jenkins, Terraform, Docker, CI/CD, Cloud Engineer, Rajat Kumar">
+    <meta property="og:title" content="Rajat Kumar - DevOps Engineer | Portfolio">
+    <meta property="og:description"
+        content="Building scalable infrastructure, automating CI/CD pipelines, and delivering reliable cloud solutions.">
+    <meta property="og:image" content="assets/images/hero-image.jpg">
+    <meta property="og:type" content="website">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+    <nav>
+        <div class="nav-logo">RK</div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#achievements" class="nav-link">Achievements</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">🌙</button>
+            <a href="Rajat Kumar - Resume.docx" class="resume-btn" download>📥 Resume</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <img src="assets/images/hero-image.jpg" alt="Rajat Kumar" class="hero-image">
+                <div class="hero-divider"></div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-content">
+                    <h1>Rajat Kumar</h1>
+                    <div class="hero-role">DevOps Engineer</div>
+                    <p class="hero-subtitle">Building scalable infrastructure, automating CI/CD pipelines, and
+                        delivering reliable cloud solutions. 7+ years of IT expertise with 2 years in DevOps.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                        <a href="#experience" class="btn btn-secondary">View Work</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="section-container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>Results-driven DevOps Engineer with 7 years of IT experience including 5 years in Linux/Windows
+                    system administration and 2 years in specialized DevOps work. Consultant at Genpact Headstrong
+                    Capital Markets.</p>
+                <p style="margin-top: 1rem;">I specialize in building and optimizing CI/CD pipelines, infrastructure as
+                    code, containerization, and observability solutions. Focus on improving deployment reliability,
+                    speed, and system resilience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">Consultant (DevOps-Engineer)</div>
+                        <div class="timeline-company">Genpact Headstrong Capital Markets</div>
+                        <div class="timeline-date">July 2023 – Present | Gurgaon</div>
+                        <ul class="timeline-description">
+                            <li>Built and operated CI/CD pipelines in Jenkins integrating Git, SonarQube, and JFrog
+                                Artifactory; produced versioned artifacts, built/pushed Docker images, and deployed to
+                                Amazon EKS.</li>
+                            <li>Created and maintained Kubernetes namespaces, ConfigMaps, Secrets, Services, Ingress,
+                                and RBAC policies.</li>
+                            <li>Containerized applications with Docker, optimized images, and implemented multi-stage
+                                builds to reduce attack surface and build times.</li>
+                            <li>Provisioned AWS infrastructure with Terraform (VPC, subnets, security groups, EKS/EC2,
+                                RDS, S3, IAM) using reusable modules and remote state, enabling consistent
+                                multi-environment deployments</li>
+                            <li>Implemented GitOps practices with ArgoCD for continuous deployment, enabling
+                                version-controlled infrastructure and automated rollbacks.</li>
+                            <li>Managed artifact storage and image distribution using JFrog Artifactory and Docker Hub.
+                            </li>
+                            <li>Hands-on experience with AWS services including IAM, VPC, EC2, EKS, EBS, S3, ELB, Auto
+                                Scaling, Route53, CloudWatch, and SNS.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">Senior Associate</div>
+                        <div class="timeline-company">Genpact Headstrong Capital Markets</div>
+                        <div class="timeline-date">Jan 2021 – July 2023 | Gurgaon</div>
+                        <ul class="timeline-description">
+                            <li>Managed client business applications, resolved escalated issues from L1, and performed
+                                root cause analysis.</li>
+                            <li>Utilized ServiceNow for tracking incidents, generating bi-weekly and monthly reports.
+                            </li>
+                            <li>Tested application functionality on Disaster Recovery (DR) servers to ensure high
+                                availability.</li>
+                            <li>Conducted UAT for ServiceNow integrations, ensuring 100% accuracy in incident creation
+                                and alerting</li>
+                            <li>Testing new application release and raising change requests on the live system.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">Customer Support Engineer</div>
+                        <div class="timeline-company">CMS IT Services</div>
+                        <div class="timeline-date">Jan 2018 – June 2020 | Gurgaon</div>
+                        <ul class="timeline-description">
+                            <li>Managed and troubleshot both Linux and Windows machines, ensuring system uptime and
+                                smooth operations.</li>
+                            <li>Created and maintained cron jobs on Linux systems to automate tasks such as temporary
+                                file cleanup and log rotation.</li>
+                            <li>Installed security patches and OS updates on Linux and Windows systems to maintain
+                                compliance and minimize vulnerabilities.</li>
+                            <li>Handled user and permission management (Linux file permissions, shared folder access).
+                            </li>
+                            <li>Diagnosed and troubleshot network connectivity issues using tools like ping, tracert,
+                                and escalated to the network team when required.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>☁️ Cloud & Infrastructure</h3>
+                    <ul class="skill-list">
+                        <li>AWS (IAM, VPC, EC2, EKS, S3, RDS)</li>
+                        <li>VPC & Networking</li>
+                        <li>EC2 & Auto Scaling</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>🔄 CI/CD & Automation</h3>
+                    <ul class="skill-list">
+                        <li>Jenkins Pipeline</li>
+                        <li>ArgoCD (GitOps)</li>
+                        <li>SonarQube Code Quality</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>🐳 Containers & Orchestration</h3>
+                    <ul class="skill-list">
+                        <li>Docker & Containerization</li>
+                        <li>Kubernetes Management</li>
+                        <li>Helm Charts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Key Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🚀</div>
+                    <h4>CI/CD Pipeline Automation</h4>
+                    <p>Built enterprise-grade CI/CD pipelines using Jenkins, reducing deployment time significantly.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">☸️</div>
+                    <h4>Kubernetes Infrastructure</h4>
+                    <p>Designed and managed Kubernetes clusters with advanced networking and RBAC policies.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">☁️</div>
+                    <h4>AWS Cloud Provisioning</h4>
+                    <p>Architected complete AWS infrastructure using Terraform including VPC and EKS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div class="cert-card"
+                    style="background: rgba(0, 191, 165, 0.08); border-top: 4px solid var(--accent-teal); padding: 2rem; border-radius: 5px;">
+                    <span
+                        style="background: rgba(0, 191, 165, 0.2); color: var(--accent-teal); padding: 0.3rem 0.8rem; border-radius: 3px; font-size: 0.8rem; font-weight: 600;">In
+                        Progress</span>
+                    <div style="color: var(--text-light); font-size: 1.2rem; margin-top: 1rem; font-weight: 600;">Azure
+                        Administrator Associate</div>
+                    <div style="color: var(--accent-teal); margin-top: 0.5rem;">Microsoft Azure</div>
+                </div>
+                <div class="cert-card"
+                    style="background: rgba(0, 191, 165, 0.08); border-top: 4px solid var(--accent-teal); padding: 2rem; border-radius: 5px;">
+                    <span
+                        style="background: rgba(0, 191, 165, 0.2); color: var(--accent-teal); padding: 0.3rem 0.8rem; border-radius: 3px; font-size: 0.8rem; font-weight: 600;">In
+                        Progress</span>
+                    <div style="color: var(--text-light); font-size: 1.2rem; margin-top: 1rem; font-weight: 600;">AWS
+                        Solutions Architect</div>
+                    <div style="color: var(--accent-teal); margin-top: 0.5rem;">Amazon Web Services</div>
+                </div>
+                <div class="cert-card"
+                    style="background: rgba(0, 191, 165, 0.08); border-top: 4px solid var(--accent-teal); padding: 2rem; border-radius: 5px;">
+                    <span
+                        style="background: rgba(0, 191, 165, 0.2); color: var(--accent-teal); padding: 0.3rem 0.8rem; border-radius: 3px; font-size: 0.8rem; font-weight: 600;">Planned</span>
+                    <div style="color: var(--text-light); font-size: 1.2rem; margin-top: 1rem; font-weight: 600;">
+                        Kubernetes Associate (CKA)</div>
+                    <div style="color: var(--accent-teal); margin-top: 0.5rem;">CNCF</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Notable Projects</h2>
+            <div style="margin-top: 3rem;">
+                <div
+                    style="background: rgba(0, 191, 165, 0.08); border: 1px solid rgba(0, 191, 165, 0.2); padding: 2rem; border-radius: 10px;">
+                    <div style="color: var(--accent-teal); font-weight: 600; margin-bottom: 0.5rem;">In Development
+                    </div>
+                    <div style="font-size: 1.3rem; color: var(--text-light); font-weight: 700; margin-bottom: 1rem;">🔄
+                        CI/CD Pipeline with Container Orchestration</div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">End-to-end DevOps CI/CD pipeline
+                        demonstrating automation across the entire software delivery lifecycle.</p>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span
+                            style="background: rgba(0, 191, 165, 0.15); color: var(--accent-teal); padding: 0.4rem 0.8rem; border-radius: 5px; font-size: 0.9rem;">Jenkins</span>
+                        <span
+                            style="background: rgba(0, 191, 165, 0.15); color: var(--accent-teal); padding: 0.4rem 0.8rem; border-radius: 5px; font-size: 0.9rem;">Docker</span>
+                        <span
+                            style="background: rgba(0, 191, 165, 0.15); color: var(--accent-teal); padding: 0.4rem 0.8rem; border-radius: 5px; font-size: 0.9rem;">Kubernetes</span>
+                        <span
+                            style="background: rgba(0, 191, 165, 0.15); color: var(--accent-teal); padding: 0.4rem 0.8rem; border-radius: 5px; font-size: 0.9rem;">ArgoCD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-degree">B. Tech</div>
+                    <div class="education-institution">Electronics and Communication Engineering</div>
+                    <div class="education-institution">Guru Gobind Singh Indraprastha University</div>
+                    <div class="education-years">2013 - 2016</div>
+                </div>
+                <div class="education-card">
+                    <div class="education-degree">Full Time Diploma</div>
+                    <div class="education-institution">Digital Electronics</div>
+                    <div class="education-institution">Board of Technical Education</div>
+                    <div class="education-years">2010 - 2013</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 2rem;">Let's connect and
+                    discuss how I can help with your DevOps needs.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-label">✉️ Email</div>
+                        <div class="contact-value"><a href="mailto:kumar7.rajat@gmail.com">kumar7.rajat@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">📍 Location</div>
+                        <div class="contact-value">New Delhi, India</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">💼 LinkedIn</div>
+                        <div class="contact-value"><a href="https://www.linkedin.com/in/kumar7-rajat"
+                                target="_blank">linkedin.com/in/kumar7-rajat</a></div>
+                    </div>
+                </div>
+                <div class="contact-buttons">
+                    <a href="mailto:kumar7.rajat@gmail.com" class="btn btn-primary">Send Email</a>
+                    <a href="https://www.linkedin.com/in/kumar7-rajat" target="_blank" class="btn btn-secondary">Connect
+                        on LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="floating-contact">
+        <button class="floating-btn" id="floatingBtn" aria-label="Open Contact Menu">💬</button>
+        <div class="floating-menu" id="floatingMenu">
+            <a href="mailto:kumar7.rajat@gmail.com">📧 Email</a>
+            <a href="https://www.linkedin.com/in/kumar7-rajat" target="_blank">💼 LinkedIn</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Rajat Kumar. All rights reserved. | DevOps Engineer | Cloud Infrastructure Specialist</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
